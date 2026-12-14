@@ -1,0 +1,647 @@
+# url https://www.dropbox.com/scl/fi/518khk5dicbj9vuar1bwu/liste-conv
+# url finder if the link changes 
+# https://esby.pages-perso.free.fr/cosplay-photo-convention-list/
+# http://esby.free.fr/cosplay-photo-convention-list/
+# dedicated instagram https://www.instagram.com/european.photocon.list/
+# maintainer: https://www.instagram.com/esby.photo/
+
+#to update / add event or give / notify information please contact esby.photo at instagram
+
+# en: warning: I am manually maintaining the list and I can make errors, especially on dates.
+# You should double check the dates and important information with the official sites
+# Feel free to report any errors, I'll try to fix these ASAP.
+
+# fr: avertissement: je maintiens manuellement cette liste et je peux faire des erreurs, en particulier sur les dates
+# Vous devriez verifiez systématiquement les dates et les informations importantes avec les sites officiels
+# Vous pouvez me signaler les erreurs, j'essaierai de les corriger dés que possible.
+
+# fr: 
+# liste des événements de type photo cosplay en Europe
+# c'est à dire avec seulement des cosplayers et des photographes
+# sont aussi incluses des conventions ayant des exterieurs acceptables
+# ainsi que des parcs qui organisent des événements dédiés.
+#
+# certains événements tels que viencon et secretcon sont classés
+# de manière séparée dans la mesure ou ils vendent des tickets
+# et ne selectionnent pas leurs participant.es
+# selon des critères
+
+# en:
+# list of events of type "photo cosplay"
+# those who are hosted for cosplayers and photographers mainly.
+# are also includes conventions with an appropriate exterior
+# and parks that organize cosplay event dédicated.
+#
+# some events like viencon or secretcon are classed separately
+# as they are selling tickets to access the event
+# and are not enforcing a selection based on criterions.
+
+# format:
+#country - it's supposed to be without the starting #, I uses two spaces indent
+# privacy context - it's supposed to be two spaces
+#   event name @instagramtag
+#     exact place
+#       starting date
+#         ending date
+
+Suisse / Switzerland
+  privé / private
+
+    Picvetia @picvetia
+      Soleure / Solothurn
+        2027-06-11
+          2027-06-13
+            applications from 2026-12-21 to 2027-01-11
+              results on 2027-01-23
+              bookings on 2027-01-30
+              limit of participants: assuming 190 participants + 27 in waiting list
+      bellinzone / bellinzona
+        2026-04-10
+          2026-04-12
+            applications from 2025-10-01 to 2025-10-22
+              results on 2025-11-06
+              limit of participants: 190 participants + 27 in waiting list
+      Yverdon-Les-Bains 
+        2025-06-14
+          2025-06-15
+            applications from 2024-12-01 to 2024-12-28
+              limit of participants: 60 + 60 according to a dm with the convention account (there is also a waiting list of 10+10)
+              results on 2025-01-19 
+      Soleure / Solothurn
+        2024-05-18
+          2024-05-19
+            applications dates are unknown - the information was lost
+              limit of participants: 30 + 30 according to an instagram stories announcing the result on 2025-11-06   
+
+    Coslantia @coslantia_events
+      Fribourg / Schwarzsee
+        2025-10-17
+          2025-10-19
+            applications from 2025-01-15 to 2025-02-15
+              results on 2025-03-15
+              2024 participants can skip the selection process before 2025 starts.
+              number of max participants is unknown.
+
+      Fribourg / Schwarzsee
+        2024-09-26
+          2024-09-28
+
+    Coslantia_short (événement d'une journée / one day event)
+      Gothard
+        2024-07-27
+          2024-07-27
+
+    Swiss Pixel Cosplay @swiss_pixels_cosplay
+      Canton du Valais, Switzerland
+        2027-08-13
+          2027-08-15
+            application dates are unknown
+      Canton du Valais, Switzerland
+        2026-08-07
+          2026-08-09
+            edition reported to 2027
+
+  public
+    (to be added if known)
+
+France
+
+  privé / private
+
+    Focus @focus_cosplay
+      Tours?
+        2027-09-XX
+          2027-09-XX
+            official dates are not known yet
+      Tours
+        2026-09-04
+          2026-09-06
+            applications from 2026-02-25 to 2026-04-08
+      Tours 
+        2025-09-26
+          2025-09-28
+            applications from 2025-04-02 to 2025-05-11
+      Nevers
+        2024-09-14
+          2024-09-15
+
+    click.and.cosplay @click.and.cosplay
+      Lyon
+        2027-03-19
+          2027-03-21
+            applications from 2026-08-30 to 2026-09-30
+
+    creat_n_connect @creat_n_connect
+      Château de Lichtenberg
+        2027-03-13
+          2027-03-14
+            applications from 2026-11-24 to 2026-12-23
+
+  private convention or events
+
+    La Taniere du Cosplay @la_taniere_du_cosplay_fr
+      Segré en Anjou Bleu
+        2026-03-07
+          2026-03-08
+            applications on 2026-01-26
+            note: first arrived first served
+      Clisson
+        2026-04-25
+          2026-04-26         
+            applications on 2026-03-16
+            note: first arrived first served
+      Poulignen Thème Plage
+        2026-06-XX
+          2026-06-XX
+      Poitiers
+        2026-10-XX
+          2026-10-XX
+      Noel
+        2026-12-XX
+          2026-12-XX
+
+  public park
+
+    Kamiplay @kamiplay_parcoriental
+      Parc de Malauvrier
+        2026-07-18
+          2026-07-19
+            This event is on registration only. You have to check and to agree with their regulations.
+      Parc de Malauvrier
+        2025-07-12
+          2025-07-13
+            This event is on registration only. You have to check and to agree with their regulations.
+      Parc de Malauvrier
+        2024-07-05
+          2024-07-06
+
+    Psycho Beach Party 2026 Bordeaux (événement photo plage sur inscription / photo cosplay beach event) @les_psychos_events
+      Lac de Carcans / Bordeaux
+        2026-07-25
+          2026-07-26
+    Shoot Pirates et Sirenes 2026 Bordeaux Carcans (événement photo plage sur inscription / photo cosplay beach event) @les_psychos_events
+      Lac de Carcans / Bordeaux
+        2026-06-26
+          2026-06-26
+    Psycho Beach Party 2025 Sud (évenement photo plage sur inscription / photo cosplay beach event on inscription) @les_psychos_events
+      Hyeres
+        2025-06-14
+          2025-06-15
+    Psycho Beach Party 2025 Bordeaux (événement photo plage sur inscription / photo cosplay beach event) @les_psychos_events
+      Lac de Carcans / Bordeaux
+        2025-07-12
+          2025-07-13
+
+  public convention
+
+    Japan Party @japan.party
+      Parc Floral de Paris
+        2027-05-15
+          2027-05-17
+      Parc Floral de Paris
+        2026-05-23
+          2026-05-25
+      Parc Floral de Paris
+        2025-04-19
+          2025-04-21
+      Parc Floral de Paris
+        2024-03-30
+          2024-04-01
+
+    Festival Harajuku @festival.harajuku
+      Parc de Bercy, Paris
+        2027-09-XX
+          2027-09-XX
+      Parc de Bercy, Paris
+        2026-09-12
+          2026-09-13
+      Parc de Bercy, Paris
+        2025-09-13
+          2025-09-14
+      Parc de Bercy, Paris 
+        2024-09-14
+          2024-09-15
+
+  (to be completed if needed) 
+
+Italie / Italy
+
+  privé / private
+
+    Volta @il.volta
+      Volta Mantovana
+        2027-05-23
+          2027-05-25
+            applications from 2026-11-06 to 2026-12-01
+            results date unknown yet
+      Volta Mantovana
+        2026-05-08
+          2026-05-10
+            applications from 2025-11-07 to 2025-12-07
+            results date on 2026-01-07 according to website
+      Volta Mantovana
+        2025-05-03
+          2025-05-05 
+            applications from 2024-11-09 to 2024-12-08
+            results on 2024-12-27
+ 
+
+    La Fortezza Del Cosplay  @lafortezzadelcosplay
+      Garfagnana (Province de Lucques / Province of Lucca)
+        2027-09-17
+          2027-09-19
+            application dates are unknown
+      Garfagnana (Province de Lucques / Province of Lucca)
+        2026-09-18
+          2026-09-20
+            applications from 2026-05-11 to 2026-07-10
+            les dates d'application e sont pas connues et incertaines / dates of applications are not known yet and unsure
+      Garfagnana (Province de Lucques / Province of Lucca)
+        2025-09-19
+          2025-09-21
+            applications from 2025-03-03 to 2025-04-27
+              source - https://www.instagram.com/p/DFz4QCMNhbG/?img_index=1
+      Garfagnana (Province de Lucques / Province of Lucca)
+        2024-09-21
+          2024-09-23
+
+    San Marino Photo Cosplay @sanmarinophoto
+      San Marino
+        2027-06-25
+          2027-06-27
+            application dates are unknown
+      San Marino
+        2026-06-26
+          2026-06-28
+            applications from 2025-12-24 to 2026-02-22
+      San Marino
+        2025-06-20
+          2025-06-22
+            applications from 2025-03-01 to 2025-04-21
+            source story on 2025-02-11
+      San Marino
+        2024-06-21
+          2024-06-23
+
+    Pulverisium @pulverisium
+      Polverigi (Province d'Ancône / Province of Ancona)
+        2027-09-24
+          2027-09-26
+            application dates are unkown
+      Polverigi (Province d'Ancône / Province of Ancona)
+        2026-09-25
+          2026-09-27
+            applications from 2026-03-15 to 2026-04-15
+      Polverigi (Province d'Ancône / Province of Ancona)
+        2025-09-26
+          2025-09-28
+            applications from 2025-02-21 to 2025-03-31
+              source: story + discord - https://www.instagram.com/stories/highlights/17855674770331025/
+              results on 2025-04-06
+      Polverigi (Province d'Ancône / Province of Ancona)
+        2024-09-28 
+          2024-09-29        
+
+    CosplayPhoto_event @CosplayPhoto_event
+      Turin / Torino
+        2027-05-14
+          2027-05-16
+            applications from 2026-10-16 to 2026-11-15
+              source - https://www.instagram.com/p/Dd7MfKEDPeJ/
+      Turin / Torino
+        2026-05-23
+          2026-05-24
+            applications from 2025-11-10 to 2025-11-30
+            results on 2025-12-08
+              source - https://www.instagram.com/p/DOV5DInjO7g/c/18081131500841228/
+      Turin / Torino
+        2025-05-24
+          2025-05-25
+            applications from 2024-09-02 to 2024-09-29
+            results known on 2024-10-05
+
+
+    Emotionincosplay @emotionincosplay
+      Padovano (Vénétie / Veneto)
+        2027-04-30
+          2027-05-02
+            applications from 2026-11-01 to 2026-12-20
+              initial application ending to 2026-11-30 extended to 2026-12-20 for photographers
+      Padovano (Vénétie / Veneto)
+        2026-05-30
+          2026-05-31
+            applications from 2025-12-01 to 2026-01-15 
+      Padovano (Vénétie / Veneto)
+        2025-05-30
+          2025-06-02
+            applications from 2024-11-15 to 2024-12-30 for cosplayers in duo
+            applications from 2024-11-15 to 2025-01-09 for all cosplayers 
+            applications from 2024-11-15 to 2025-01-19 for photographers or videographers
+              source: https://www.instagram.com/stories/highlights/17910914732974422/
+            results on 2025-01-23
+            limit of participants: 60C + 60P + 10V - extended to 85C 
+              source: https://www.instagram.com/p/DCY5KcMIiDy/c/18132375727374707/
+            more than 500 applications were received
+              source: story published on 2025-01-19
+
+    cosplay.n.ice @cosplay.n.ice 
+      Val di Zoldo (Vénétie - événement neige / Veneto - Snow Event)
+        2027-03-06
+          2027-03-07
+            applications from 2026-07-24 to 2026-08-16
+      Val di Zoldo (Vénétie - événement neige / Veneto - Snow Event)
+        2026-01-10
+          2026-01-11
+            applications from 2025-08-10 to 2025-09-14
+              la date de début de candidature n'est pas forcément correcte, j'ai presque manqué l'événement / applications dates might be incorrect, i almost missed the event
+
+    The Guild of Cosplay @theguildofcosplay
+      Lazio Italy
+        2027-10-XX
+          2027-10-XX
+            application dates are not known, adding the edition by default
+      Lazio Italy
+        2026-10-02
+          2026-10-04
+            applications from 2026-03-01 to 2026-03-31
+
+  public park
+
+    Sigurta Magico Mondo del Cosplay @parcosigurta
+      Valeggio sul Mincio near Volta / Verona 
+        2026-09-04
+          2026-09-06
+            l'événement dure maintenant 3 jours / the event is now on 3 days
+      Valeggio sul Mincio near Volta / Verona 
+        2025-09-06
+          2025-09-07
+            source - instagram post announcing the park schedule for september 2025 - https://www.instagram.com/p/DLALuN1odv0/
+      Valeggio sul Mincio near Volta / Verona 
+        2024-08-31
+          2024-09-01
+
+    Incanto & Magia @incantoemagia
+      Villa Pallavicini, Genova Pegli.
+        2026-05-09
+          2026-05-10
+      Villa Pallavicini, Genova Pegli.
+        2025-05-11
+          2025-05-12
+
+  public convention
+
+    Lucca Comics @luccacomicsandgames
+      Lucca
+        2027-10-28
+          2027-11-01
+      Lucca
+        2026-10-28
+          2026-11-01
+      Lucca
+        2025-10-29
+          2025-11-02
+      Lucca 
+        2024-10-30 
+          2024-11-03
+
+Allemagne / Germany / Deutschland
+
+  public convention
+
+
+    Dokomi @dokomi_expo
+      Düsseldorf 
+        2027-07-09
+          2027-07-11
+      Düsseldorf 
+        2026-05-29 
+          2026-05-31
+      Düsseldorf 
+        2025-06-06 
+          2025-06-08 
+
+Pologne / Poland / Polska
+
+  private/privé
+
+    Pixelmania @pixelmaniaevent
+      Lubomierz (Basse Silésie / Lower Silesia)
+        2027-08-XX
+          2027-08-XX
+            applications are not know yet, adding the dates by default
+      Lubomierz (Basse Silésie / Lower Silesia)
+        2026-07-31
+          2026-08-02
+            applications from 2025-12-18 to 2026-01-20
+      Lubomierz (Basse Silésie / Lower Silesia)
+        2025-08-01
+          2025-08-03
+            applications from 2024-12-23 to 2025-01-31
+      Lubomierz (Basse Silésie / Lower Silesia)
+        2024-08-03
+          2024-08-05
+
+
+Pays-Bas / The Netherlands / Nederlanden
+
+  private / privé
+    (to be completed if possible)
+
+  private convention or events
+
+    Viencon @viencon
+      Centerpark in America city
+        2026-08-28
+          2026-08-30
+            applications ticket sales 2025-10-26 
+            note: it was the last known edition, there won't be a 2027 edition
+      Centerpark in America city
+        2025-08-29
+          2025-08-31
+            applications ticket sales 2024-10-06
+
+  public convention
+
+    Elfia @kingdomofelfia
+      Haarzuilens
+        2027-05-01
+          2027-05-02
+      Haarzuilens
+        2026-05-08
+          2026-05-10
+      Haarzuilens
+        2025-04-12
+          2025-04-13
+
+Royaume-Uni / United Kingdom
+
+
+  private conventions
+
+    secretcon @secretcon.co.uk
+      HM Prison Dorchester
+        2027-06-26
+          2027-06-27
+      HM Prison Gloucester
+        2026-09-12
+          2026-09-13      
+      UCAP Airsoft Bunker 
+        2026-03-07
+          2026-03-08
+            applications ticket sales on 2026-10-13
+      Magna Science Adventure Centre
+        2025-03-01
+          2025-03-02
+            applications ticket sales 
+      Hoghton Tower
+        2025-06-21
+          2025-06-22
+            applications ticket sales 
+
+    campcosplayevents @campcosplayevents
+      bluestonewales 
+        2027-05-16
+          2027-05-19
+            applications ticket sales on 2026-07-10
+      bluestonewales 
+        2026-04-17
+          2026-04-20
+            applications ticket sales on 2025-09-01
+            la date de début de vente n'est pas forcément exacte / application start sales date might not be exact
+      bluestonewales 
+        2025-09-12
+          2025-09-15
+            applications ticket sales 
+
+    pixplay_events @pixplay_events - events in scotland
+      The Bunker - @barntonbunkeruk
+        2027-02-27
+          2027-02-27
+            applications from 2026-12-08 to 2026-12-27 
+              limit of 50 persons ( 20 photographers + 20 cosplayer + 10 helpers )
+
+
+  public park
+
+  public conventions
+
+    MCM Megacon 
+      NEC Birmingham 
+        2025-03-29
+          2025-03-30
+            location near a lake and a castle
+
+    Animeconuk
+      NEC Birmingham
+        2025-06-13
+          2025-06-15
+            location near a lake and a castle
+
+Portugal
+  private
+    (to be completed if existing)
+
+  public park
+
+    con._nect photoshooot @con._nect
+      Parque das nações / lisbon
+        2025-02-22
+          2025-02-22
+            source - https://www.instagram.com/p/DE2EHncMXly/
+
+Irlande / Ireland
+
+  privé / private
+
+
+  private conventions
+
+  public park
+
+  public conventions
+
+    QCon Belfast @qub_qcon
+      Belfast
+        2025-06-14
+          2025-06-15
+
+    Akumacon https://www.akumakon.com/
+      University of Galway
+        2026-02-13
+          2026-02-15
+      University of Galway
+        2025-02-14
+          2025-02-15
+
+  public entities
+
+    Cosplay Photographers Association of Ireland @cpai_official
+
+
+
+Belgique / Belgium
+
+  privé / private
+
+
+    Cosphoria @cosphoria.event
+      Province de Hainaut / Hainaut Province
+        2027-07-16
+          2027-07-18
+            application dates are unknown
+      Province de Hainaut / Hainaut Province
+        2026-07-24
+          2026-07-25
+            application from 2026-01-01 to 2026-01-25
+ 
+
+  private conventions
+
+  public park
+
+  public conventions
+    (to be completed if known)
+
+  public entities
+
+
+Slovakie / Slovakia
+
+  privé / private
+
+
+    wonderverse.event @wonderverse.event
+      Slovakia based event
+        2027-10-09
+          2027-10-10
+            application dates unknown yet
+      Slovakia based event
+        2026-10-10
+          2026-10-11
+            applications from 2026-04-XX to 2026-05-XX
+
+Roumanie / Romania
+
+  privé / private
+
+
+    Raw Mania @_rawmania_
+      romania based event
+        2027-03-26
+          2027-03-28
+            applications from 2026-09-01 to 2027-01-15
+              applications extended to 2027-01-15 from 2026-12-12 for the initial deadline
+              participation fee of 50 euros
+
+Autriche / Austria
+
+  privé / private
+
+
+
+    Cosplay Photo Summit Katschberg @cosphotosummit
+      Snow based event on the Katschberg in Austria
+        2027-03-19
+          2027-03-21
+            applications from 2026-11-25 to 2026-12-26
+
