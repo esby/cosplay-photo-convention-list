@@ -95,7 +95,7 @@ Suisse / Switzerland
       Canton du Valais, Switzerland
         2027-08-13
           2027-08-15
-            application dates are unknown
+            applications from 2027-01-15 to 2027-02-15
       Canton du Valais, Switzerland
         2026-08-07
           2026-08-09
@@ -164,8 +164,8 @@ France
 
     Kamiplay @kamiplay_parcoriental
       Parc de Malauvrier
-        2026-07-XX
-          2026-07-XX
+        2027-07-XX
+          2027-07-XX
             This event is on registration only. You have to check and to agree with their regulations.
       Parc de Malauvrier
         2026-07-18
@@ -371,6 +371,9 @@ Italie / Italy
 
     Sigurta Magico Mondo del Cosplay @parcosigurta
       Valeggio sul Mincio near Volta / Verona 
+        2027-09-XX
+          2027-09-XX
+      Valeggio sul Mincio near Volta / Verona 
         2026-09-04
           2026-09-06
             l'événement dure maintenant 3 jours / the event is now on 3 days
@@ -383,6 +386,9 @@ Italie / Italy
           2024-09-01
 
     Incanto & Magia @incantoemagia
+      Villa Pallavicini, Genova Pegli.
+        2027-05-XX
+          2027-05-XX
       Villa Pallavicini, Genova Pegli.
         2026-05-09
           2026-05-10
@@ -592,11 +598,11 @@ Belgique / Belgium
       Province de Hainaut / Hainaut Province
         2027-07-16
           2027-07-18
-            application dates are unknown
+            applications from 2027-01-27 to 2027-02-26
       Province de Hainaut / Hainaut Province
         2026-07-24
           2026-07-25
-            application from 2026-01-01 to 2026-01-25
+            applications from 2026-01-01 to 2026-01-25
  
 
   private conventions
