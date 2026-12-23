@@ -232,8 +232,8 @@ Italie / Italy
 
     Volta @il.volta
       Volta Mantovana
-        2027-05-23
-          2027-05-25
+        2027-04-23
+          2027-04-25
             applications from 2026-11-06 to 2026-12-01
             results date unknown yet
       Volta Mantovana
