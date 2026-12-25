@@ -435,8 +435,9 @@ Pologne / Poland / Polska
 
     Pixelmania @pixelmaniaevent
       Lubomierz (Basse Silésie / Lower Silesia)
-        2027-08-XX
-          2027-08-XX
+        2027-08-13
+          2027-08-15
+            announced 2026-12-25
             applications are not know yet, adding the dates by default
       Lubomierz (Basse Silésie / Lower Silesia)
         2026-07-31
@@ -499,7 +500,7 @@ Royaume-Uni / United Kingdom
       UCAP Airsoft Bunker 
         2026-03-07
           2026-03-08
-            applications ticket sales on 2026-10-13
+            applications ticket sales on 2025-10-13
       Magna Science Adventure Centre
         2025-03-01
           2025-03-02
